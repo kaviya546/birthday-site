@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Bestie 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    text-align: center;
+    color: #fff;
+}
+
+.container {
+    padding: 40px;
+}
+
+h1 {
+    font-size: 48px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 30px #ff4da6; }
+}
+
+.message {
+    font-size: 22px;
+    margin: 20px;
+}
+
+/* Image Styling */
+.gallery {
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 220px;
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 0 0 20px pink;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* Button */
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ff4da6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff1a75;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday Bestie 🎉</h1>
+
+<p class="message">
+You are the most amazing person in my life 💖<br>
+Thank you for always being there for me 🥹✨<br>
+I love you sooo much! 💕
+</p>
+
+<!-- ⭐ YOUR PHOTOS -->
+<div class="gallery">
+    <img src="WhatsApp Image 2026-04-02 at 22.09.24 (1).jpeg">
+    <img src="WhatsApp Image 2026-04-02 at 22.09.24 (2).jpeg">
+    <img src="WhatsApp Image 2026-04-02 at 22.09.24.jpeg">
+</div>
+
+<br>
+
+<button onclick="showMessage()">Click Me 💌</button>
+
+<p id="hiddenMessage" style="display:none; font-size:20px; margin-top:20px;">
+✨ You are my forever favorite person 💕✨ i love you so so much thanks for coming into my life . I wont leave you in any situation
+</p>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
